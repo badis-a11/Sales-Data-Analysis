@@ -1,0 +1,39 @@
+# Superstore Sales Analysis
+
+## Project Overview
+This project analyzes Superstore sales data to identify business insights, sales trends, and profitability patterns.
+
+## Tools & Technologies
+- Python
+- Pandas
+- Matplotlib
+- SQL
+- Power BI
+
+## Project Workflow
+1. Data Loading and Exploration
+2. Data Cleaning using Python
+3. Exploratory Data Analysis (EDA)
+4. SQL Business Analysis
+5. Data Visualization
+6. Interactive Power BI Dashboard
+
+## Key Business Questions
+- What is the total revenue?
+- Which category generates the highest sales?
+- Which region generates the highest profit?
+- What are the monthly sales trends?
+- Which products generate the highest sales?
+
+## Project Structure
+- dataset/: Original dataset
+- notebooks/: Python analysis
+- sql/: SQL queries
+- dashboard/: Power BI dashboard
+- images/: Dashboard screenshots
+
+## Dashboard Preview
+(Add dashboard screenshot here)
+
+## Conclusion
+This project demonstrates an end-to-end data analysis workflow using Python, SQL, and Power BI.
