@@ -1,39 +1,116 @@
-# Superstore Sales Analysis
+# 📊 Superstore Sales Analysis
 
-## Project Overview
-This project analyzes Superstore sales data to identify business insights, sales trends, and profitability patterns.
+## 📌 Project Overview
 
-## Tools & Technologies
-- Python
-- Pandas
-- Matplotlib
-- SQL
-- Power BI
+This project analyzes Superstore sales data to identify business trends, evaluate sales performance, and generate insights that can support better business decisions.
 
-## Project Workflow
-1. Data Loading and Exploration
-2. Data Cleaning using Python
-3. Exploratory Data Analysis (EDA)
-4. SQL Business Analysis
-5. Data Visualization
-6. Interactive Power BI Dashboard
+The analysis uses Python, SQL, and Power BI to explore sales, profit, product categories, regional performance, and monthly trends.
 
-## Key Business Questions
-- What is the total revenue?
-- Which category generates the highest sales?
-- Which region generates the highest profit?
-- What are the monthly sales trends?
-- Which products generate the highest sales?
+## 🎯 Business Objectives
 
-## Project Structure
-- dataset/: Original dataset
-- notebooks/: Python analysis
-- sql/: SQL queries
-- dashboard/: Power BI dashboard
-- images/: Dashboard screenshots
+- Analyze overall sales and profit performance.
+- Identify the best-performing product categories.
+- Compare profitability across different regions.
+- Analyze sales trends over time.
+- Identify top-performing product sub-categories.
+- Build an interactive dashboard for business reporting.
 
-## Dashboard Preview
-(Add dashboard screenshot here)
+## 🛠️ Tools & Technologies
 
-## Conclusion
-This project demonstrates an end-to-end data analysis workflow using Python, SQL, and Power BI.
+| Tool | Purpose |
+|---|---|
+| Python | Data analysis |
+| Pandas | Data manipulation and cleaning |
+| Matplotlib | Data visualization |
+| SQL | Data querying and business analysis |
+| SQLite | Database management |
+| Power BI | Interactive dashboard |
+| Git & GitHub | Version control |
+
+## 📂 Project Structure
+
+```text
+Sales-Data-Analysis/
+│
+├── dashboard/
+│   └── Superstore_Sales_Analysis.pbix
+│
+├── dataset/
+│   └── Sample - Superstore.csv
+│
+├── images/
+│   └── dashboard.png
+│
+├── notebooks/
+│   └── analysis.ipynb
+│
+├── sql/
+│   ├── 01_basic_queries.sql
+│   ├── 02_aggregations.sql
+│   ├── 03_business_analysis.sql
+│   ├── 04_advanced_queries.sql
+│   └── queries.sql
+│
+├── superstore.db
+└── README
+```
+
+## 📈 Key Business Insights
+
+Based on the Power BI dashboard:
+
+- **Total Sales:** Approximately $2.30M
+- **Total Profit:** Approximately $286.40K
+- **Total Quantity:** Approximately 38K units
+- **Total Orders:** Approximately 5K
+
+### Sales by Category
+
+Technology generates the highest sales, followed by Furniture and Office Supplies.
+
+### Profit by Region
+
+The West region has the highest profit, followed by East, South, and Central.
+
+### Sales Trend
+
+The dashboard shows an overall increase in yearly sales between 2014 and 2017, with particularly strong growth in the final two years.
+
+## 📊 Power BI Dashboard
+
+![Superstore Sales Dashboard](images/dashboard.png)
+
+The interactive dashboard includes:
+
+- KPI cards for Sales, Quantity, Profit, and Orders.
+- Sales by Category.
+- Profit by Region.
+- Monthly Sales Trend.
+- Sales by Sub-Category.
+- Interactive filters for Year, Region, and Category.
+
+## 🧠 Skills Demonstrated
+
+- Data Cleaning and Preparation
+- Exploratory Data Analysis (EDA)
+- SQL Queries and Aggregations
+- Business Intelligence
+- Data Visualization
+- KPI Analysis
+- Business Insights and Reporting
+
+## 🚀 How to Explore
+
+1. Clone this repository.
+2. Explore the dataset in the `dataset` folder.
+3. Open the Jupyter Notebook in `notebooks`.
+4. Explore the SQL queries in `sql`.
+5. Open the Power BI file in `dashboard` using Power BI Desktop.
+
+## 👨‍💻 Author
+
+**Badis Lallouche**
+
+Aspiring Data Analyst | Python | SQL | Power BI
+
+[GitHub Profile](https://github.com/badis-a11)
